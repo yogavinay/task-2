@@ -1,0 +1,11 @@
+ollama>=0.1.0
+openai-whisper>=20231117
+pyttsx3>=2.90
+gTTS>=2.3.2
+sounddevice>=0.4.6
+scipy>=1.11.0
+numpy>=1.24.0
+rich>=13.0.0
+requests>=2.31.0
+playsound>=1.2.2
+
